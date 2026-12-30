@@ -129,6 +129,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .panel.card{ background:var(--void); }
   .panel.op-short{ min-height:56vh; min-height:56svh; }
+  /* the banner logo sits on pure black; lighten keeps only what is brighter than
+     the page, so the image's black frame leaves no visible box */
+  .panel.op-short .art{ mix-blend-mode:lighten; }
   /* halve the breathing room between the Cat image and this header.
      Only the text panel shrinks — shortening the image panel would shrink the
      artwork itself, since the art is height-constrained under background-size:contain. */
